@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://rshabazahmed-hash.github.io/tech_for_V.I/sitemap.xml
+Sitemap: https://techforvi2020.github.io/tech_for_v.i/sitemap.xml

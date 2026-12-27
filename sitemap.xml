@@ -1,33 +1,63 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://rshabazahmed-hash.github.io/tech_for_V.I/</loc>
+    <loc>https://techforvi2020.github.io/tech_for_v.i/</loc>
     <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://rshabazahmed-hash.github.io/tech_for_V.I/about.html</loc>
+    <loc>https://techforvi2020.github.io/tech_for_v.i/about.html</loc>
     <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://rshabazahmed-hash.github.io/tech_for_V.I/projects.html</loc>
+    <loc>https://techforvi2020.github.io/tech_for_v.i/projects.html</loc>
     <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://rshabazahmed-hash.github.io/tech_for_V.I/updates.html</loc>
+    <loc>https://techforvi2020.github.io/tech_for_v.i/updates.html</loc>
     <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://rshabazahmed-hash.github.io/tech_for_V.I/contact.html</loc>
+    <loc>https://techforvi2020.github.io/tech_for_v.i/contact.html</loc>
     <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://techforvi2020.github.io/tech_for_v.i/tutorials/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://techforvi2020.github.io/tech_for_v.i/tutorials/the-key-that-changes-your-screen-reader.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://techforvi2020.github.io/tech_for_v.i/tutorials/install-an-apk-without-the-play-store.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://techforvi2020.github.io/tech_for_v.i/tutorials/garuda-1-38-what-changed.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://techforvi2020.github.io/tech_for_v.i/tutorials/talkback-settings-worth-changing.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
   </url>
 </urlset>
