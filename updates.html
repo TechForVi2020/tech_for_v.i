@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Latest Updates | Tech for V.I.</title>
+    <meta name="description" content="News, improvements and release announcements from Tech for V.I.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+    <link rel="apple-touch-icon" sizes="192x192" href="assets/favicon-192.png">
+</head>
+<body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <header>
+        <div class="container header-inner">
+            <a class="brand" href="index.html" aria-label="Tech for V.I. home"><img class="brand-logo" src="assets/logo-transparent.svg" alt="Tech for V.I. logo: an eye drawn in thick gold lines, with a sound wave inside it" width="52" height="52"> Tech for V.I.</a>
+            <nav aria-label="Main navigation">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="projects.html">Our Projects</a></li>
+                    <li><a href="updates.html" aria-current="page">Updates</a></li>
+                    <li><a href="tutorials/">Tutorials</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <main id="main-content">
+        <section aria-labelledby="updates-heading">
+            <div class="container">
+                <h1 id="updates-heading">Latest Updates</h1>
+                <p class="section-intro">Check this page for project news, new versions, improvements and bug-fix announcements from Tech for V.I.</p>
+                <h2>13 December 2026, Garuda is out.</h2>
+                <p>Garuda, our Android transport game for blind and partially sighted players, is now available. Five vehicles, 63 Indian cities, and 2,366 real Indian Railways trains with their real numbers and stops. It is free, with no ads and no in-app purchases.</p>
+                <ul>
+                    <li><a class="button" href="downloads/garuda-latest.apk">Download Garuda</a></li>
+                    <li><a class="button button-secondary" href="https://vijaybv83-hue.github.io/Garuda/watch.html">Watch the walkthrough</a></li>
+                    <li><a class="button button-secondary" href="https://vijaybv83-hue.github.io/Garuda/report-a-problem.html">Report a problem</a></li>
+                </ul>
+                <h2>26 December 2026, Garuda 1.48.</h2>
+                <p>Garuda 1.48 is out. The train now shows a real photograph of a locomotive that moves with the run, so a partially sighted player can see the vehicle they are driving: it rocks as it goes, a light trail builds at speed, and it takes the light of the hour. Bus, car, bike and metro come next.</p>
+                <p>It also adds quests, so there is somewhere to go and a reason to get there: a short haul and a long haul in the car, the bus and the train, each with a clock, a halfway call, points for finishing and a plain line if the time runs out.</p>
+                <p>You can now play with the screen off. A new row in each game's settings keeps the run going with the phone in your pocket, with the headphone buttons working for play, pause and speed.</p>
+                <p>Ride with a friend is here. One phone hosts a ride and reads out a five character code, the friend types it on their phone, and each phone says where the other one is every few seconds.</p>
+                <p>Choosing a city by letter is back beside voice search, and TalkBack now goes quiet while voice search is listening, so the phone does not hear two voices or pick up the game's own speech. Speed limits follow the run: 50 km/h under 100 km, 90 above it, in every vehicle. The app also checks for its own updates now and offers the new version when there is one.</p>
+                <ul>
+                    <li><a class="button" href="downloads/garuda-latest.apk">Download Garuda 1.48 (Android, 19 MB)</a></li>
+                    <li><a class="button button-secondary" href="tutorials/garuda-1-38-what-changed.html">What changed in Garuda 1.38</a></li>
+                </ul>
+                <h2>26 December 2026, Sadhana 6.0 with a Learn tab.</h2>
+                <p>Sadhana 6.0 is out. It adds a Learn tab with five courses: English grammar, Kannada grammar, Computer, Email composing and Spoken English. The computer course starts from what a computer is and goes through the processor, files and folders, the whole Word ribbon tab by tab, Excel formulas and VLOOKUP, and the questions an interviewer asks.</p>
+                <p>There are 75 lessons. Each one reads in short sections, asks a question after every section, and finishes with four more, then gives you a practice step to do on the laptop. The grammar courses are scored and feed the same review ladder as the quiz. Kannada grammar is entirely in Kannada and is spoken with a Kannada voice.</p>
+                <p>Two more additions: listen mode, which plays a lesson as audio with the screen off, and interview practice, which asks the interview questions, records your answer and plays it back.</p>
+                <p>This version also fixes four bugs found by a full sweep. The worst affected the whole app: a line spoken just as a screen closed was never heard, which is why some messages seemed to go missing.</p>
+                <ul>
+                    <li><a class="button" href="downloads/sadhana-latest.apk">Download Sadhana 6.0 (Android, 3 MB)</a></li>
+                    <li><a class="button button-secondary" href="tutorials/install-an-apk-without-the-play-store.html">How to install an APK without the Play Store</a></li>
+                </ul>
+                <!-- Add dated update entries here when announcements are ready. -->
+            </div>
+        </section>
+    </main>
+    <footer>
+        <div class="container">
+            <p><strong>Tech for V.I.</strong></p>
+            <p>Empowering the V.I. Community Through Technology.</p>
+            <p>Built with accessibility and inclusion in mind.</p>
+            <p>&copy; <span id="current-year">2026</span> Tech for V.I. All rights reserved.</p>
+        </div>
+    </footer>
+    <script>
+        document.getElementById("current-year").textContent = new Date().getFullYear();
+    </script>
+</body>
+</html>

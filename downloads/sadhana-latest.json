@@ -1,0 +1,12 @@
+{
+  "app": "Sadhana",
+  "package": "com.vijay.sadhana",
+  "versionName": "6.0",
+  "versionCode": 46,
+  "apkUrl": "https://rshabazahmed-hash.github.io/tech_for_V.I/downloads/sadhana-latest.apk",
+  "sizeBytes": 3376847,
+  "sha256": "019d48e3d007bcc7cff448019adea210aca2193723433ae12e6fc0505b5f976b",
+  "publishedAt": "2026-12-26",
+  "notes": "All five Learn tab courses rebuilt and fully bilingual, with AI chapters, and the screen reader steps corrected.",
+  "minSdk": 21
+}

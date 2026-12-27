@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The key that changes your screen reader without telling you | Tech for V.I.</title>
+    <meta name="description" content="Insert and 2 changes NVDA's typed character echo instead of reading the line. What the two commands really do, how to check the echo setting and set it back, and the same check for TalkBack's keyboard echo on Android.">
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="tutorials.css">
+    <link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32.png">
+    <link rel="apple-touch-icon" sizes="192x192" href="../assets/favicon-192.png">
+</head>
+<body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <header>
+        <div class="container header-inner">
+            <a class="brand" href="../index.html" aria-label="Tech for V.I. home"><img class="brand-logo" src="../assets/logo-transparent.svg" alt="Tech for V.I. logo: an eye drawn in thick gold lines, with a sound wave inside it" width="52" height="52"> Tech for V.I.</a>
+            <nav aria-label="Main navigation">
+                <ul>
+                    <li><a href="../index.html">Home</a></li>
+                    <li><a href="../about.html">About Us</a></li>
+                    <li><a href="../projects.html">Our Projects</a></li>
+                    <li><a href="../updates.html">Updates</a></li>
+                    <li><a href="./">Tutorials</a></li>
+                    <li><a href="../contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main-content">
+        <section>
+            <div class="container">
+                <article>
+                <h1>The key that changes your screen reader without telling you</h1>
+                <p class="small">By Vijay. 27 December 2026.</p>
+
+                <p>A learner reads a guide. The guide says press Insert and 2 to hear the line you are on. They press it. No line. They press it again. Still no line. Something did change, and it was not the reading.</p>
+
+                <h2>Two keys, two jobs</h2>
+                <p>Insert is the NVDA key. NVDA uses it as its modifier, along with the number pad's zero with Num Lock off, and Caps Lock if you choose it. So every NVDA command starts the same way, and the last key decides what happens.</p>
+                <p>Insert and 2 controls Speak typed characters. That setting decides whether NVDA says the letters you type. It has three states: off, only in edit controls, and always. Insert and 3 does the same for whole words.</p>
+                <p>Reading the line is a different command. In the desktop keyboard layout it is Insert and the up arrow. In the laptop layout it is Insert and L. Press it twice and NVDA spells the line. Press it three times and it spells with character descriptions: Alpha, Bravo, Charlie.</p>
+
+                <h2>Why the mix-up is easy</h2>
+                <p>Three reasons.</p>
+                <p>First, both commands begin with the same key. If you remember only the first half of the advice, the second half is a guess.</p>
+                <p>Second, the reading command moves with the keyboard layout. NVDA is set to the desktop layout by default. In the laptop layout, Insert and the up arrow does not read the line at all. It moves the review cursor to the previous line. So on a laptop it does something, just not the promised thing.</p>
+                <p>Third, the number keys are not one set of keys. With Num Lock off, the number pad carries review commands: 7 and 9 move by line, and 8 reports the current line. The number row's 2 changes the echo setting. A guide that says "2" may mean one of those keys, and the reader presses the other.</p>
+                <p>And the change is quiet. No dialog opens. The setting moves one step, and the first sign is often that typing has gone silent.</p>
+
+                <h2>Check the echo, and set it back</h2>
+                <p>The surest way is the settings dialog. Open the NVDA menu, then Preferences, then Settings, then Keyboard. Insert, control and K opens that page directly. Find Speak typed characters. It is a list of three choices: Off, Only in edit controls, and Always. Choose the one you want, then press OK.</p>
+                <p>The quick way is the key itself. Each press of Insert and 2 moves the setting on to its next state. There are only three, so pressing it again brings you back round to where you started. If you are not sure where you landed, open the dialog.</p>
+                <p>To tell by ear, type a few letters into a text field. With echo on, you hear each letter as it lands. With it off, you hear nothing until you move. If you can type a whole word in silence, echo is off, or it is on for edit controls only and you are not in one.</p>
+                <p>One caution. Speak typed characters and Speak typed words are separate settings on separate keys, Insert and 2 and Insert and 3. Changing one leaves the other alone.</p>
+
+                <h2>The same check on Android</h2>
+                <p>TalkBack calls this keyboard echo. Google's own settings page says it plainly: to manage speech preferences like keyboard echo, set Verbosity to Custom. So open TalkBack settings, choose Verbosity, set it to Custom, and look for keyboard echo.</p>
+                <p>Headings differ between phone makers and TalkBack versions. If you do not find it, read the headings near Verbosity and Advanced settings instead of deciding it is missing.</p>
+                <p>To hear where you stand, open a text field, a note or an unsent message. Touch a letter. TalkBack reads the key under your finger. Now double tap to type it. If you hear the letter again as it lands in the field, echo is speaking. If the field stays quiet after the double tap, it is not speaking characters.</p>
+                <p>If you type on a physical keyboard, Google's keyboard shortcut page lists a Cycle typing echo command among the reading controls. That is the Android version of the same trap, and the same way back.</p>
+
+                <h2>A rule worth keeping</h2>
+                <p>If a key does not do what a guide promised, do not press it again in a hurry. First find out what it did do. Press it once more and listen. Open the settings page it belongs to. Then decide. A three-state setting moves a step each time, so a hurried second press can leave you two steps from where you started.</p>
+
+                <h2>For a learner</h2>
+                <p>Nothing is broken. The setting just moved.</p>
+
+                <h2>Sources</h2>
+                <ul>
+                <li><a href="https://www.nvaccess.org/files/nvda/documentation/keyCommands.html">https://www.nvaccess.org/files/nvda/documentation/keyCommands.html</a></li>
+                <li><a href="https://www.nvaccess.org/files/nvda/documentation/userGuide.html">https://www.nvaccess.org/files/nvda/documentation/userGuide.html</a></li>
+                <li><a href="https://support.google.com/accessibility/android/answer/6006589">https://support.google.com/accessibility/android/answer/6006589</a></li>
+                <li><a href="https://support.google.com/accessibility/android/answer/6110948">https://support.google.com/accessibility/android/answer/6110948</a></li>
+                <li><a href="https://support.google.com/accessibility/android/answer/6283655">https://support.google.com/accessibility/android/answer/6283655</a></li>
+                </ul>
+                </article>
+                <nav>
+                <h2>Where to go next</h2>
+                <ul>
+                <li><a href="index.html">All tutorials</a></li>
+                <li><a href="../index.html">Tech for V.I. home page</a></li>
+                </ul>
+                </nav>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p><strong>Tech for V.I.</strong></p>
+            <p>Empowering the V.I. Community Through Technology.</p>
+            <p>Built with accessibility and inclusion in mind.</p>
+            <p>&copy; <span id="current-year">2026</span> Tech for V.I. All rights reserved.</p>
+        </div>
+    </footer>
+    <script>
+        document.getElementById("current-year").textContent = new Date().getFullYear();
+    </script>
+</body>
+</html>
