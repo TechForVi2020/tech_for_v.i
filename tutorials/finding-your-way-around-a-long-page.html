@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Finding your way around a long page with headings | Tech for V.I.</title>
+    <meta name="description" content="Why headings matter when you listen instead of look, how to jump from heading to heading in TalkBack on Android and in NVDA on Windows, what to do when a page has none, and how to check whether your own page has real headings.">
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="tutorials.css">
+    <link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32.png">
+    <link rel="apple-touch-icon" sizes="192x192" href="../assets/favicon-192.png">
+</head>
+<body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <header>
+        <div class="container header-inner">
+            <a class="brand" href="../index.html" aria-label="Tech for V.I. home"><img class="brand-logo" src="../assets/logo-transparent.svg" alt="Tech for V.I. logo: an eye drawn in thick gold lines, with a sound wave inside it" width="52" height="52"> Tech for V.I.</a>
+            <nav aria-label="Main navigation">
+                <ul>
+                    <li><a href="../index.html">Home</a></li>
+                    <li><a href="../about.html">About Us</a></li>
+                    <li><a href="../projects.html">Our Projects</a></li>
+                    <li><a href="../updates.html">Updates</a></li>
+                    <li><a href="./">Tutorials</a></li>
+                    <li><a href="../contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main-content">
+        <section>
+            <div class="container">
+                                <article>
+                <h1>Finding your way around a long page with headings</h1>
+                <p class="small">28 December 2026.</p>
+
+                <p>A long page read from the top is a wall of words. A sighted reader skims it: the eye finds a bold line, decides, moves on. When you listen, the words arrive one at a time, and there is no skimming unless the page gives you something to jump between.</p>
+                <p>Headings are that something.</p>
+
+                <h2>What a heading does for a listener</h2>
+                <p>A heading names the part that comes after it. On a well built page the headings form an outline: the page title, the main sections, the smaller parts inside them. A screen reader can move from one heading to the next without reading what is in between. So you can hear the shape of a page in a few swipes, choose the section you want, and start reading there.</p>
+                <p>Links take you elsewhere. Buttons do things. A heading is the only thing that says a new section starts here, and the only thing that lets you skip a section you do not need.</p>
+
+                <h2>TalkBack on Android</h2>
+                <p>TalkBack calls these jump commands reading controls. Choose the movement you want, then swipe.</p>
+                <p>In Chrome, swipe down then up, or up then down, until you hear the control you want. On phones with multi finger gestures, a three finger swipe up or down does the same. When TalkBack says Headings, stop. Swipe down for the next heading, swipe up for the one before. Google's help puts it plainly: Headings jumps to the next or previous heading, if available.</p>
+                <p>If Headings is not in your list, you can add it. Open TalkBack settings, then Customize menus, then Customize reading controls. You can add headings one level at a time, Heading 1 through Heading 6. Wording moves between versions, so if those items are not there, search the settings for the word customize.</p>
+                <p>With a physical keyboard, the Default keymap uses the TalkBack key with h, with shift and h, or with a number from 1 to 6. The Enhanced keymap uses the same letters on their own, in Browse mode, which you turn on by double pressing the TalkBack key. Either way, the TalkBack key plus control and h opens a list of every heading on the page. You choose the TalkBack key in TalkBack settings, under Advanced settings, then Keyboard shortcuts, then Choose modifier key.</p>
+
+                <h2>NVDA on Windows</h2>
+                <p>NVDA does the same work in Browse mode, which is how it reads web pages. Press h for the next heading, and shift and h for the previous one. A number from 1 to 6 jumps to the next heading at that level, so you can skip the small ones. If h types a letter into the page instead, you are in Focus mode; NVDA and space goes back to Browse mode.</p>
+                <p>The way I would learn first is NVDA and F7. Choose Headings and you get the whole outline in one window, with an edit field to filter it. NVDA can also report a heading as you read it. That setting sits in Document Formatting, which NVDA and control and d opens, in the group called Elements.</p>
+
+                <h2>When a page has no headings</h2>
+                <p>You cycle to Headings, swipe down, and nothing moves. In NVDA, h does nothing and the Headings tab is empty. The page is not broken; it has no outline. You can still read it, you just cannot skip.</p>
+                <p>Three things help. Move by paragraph or by line, which both screen readers offer. Use links and buttons as markers, since a menu or a footer often sits where a section break should be. And search for the word you expect: NVDA and control and f opens a find box, and TalkBack has Screen search in the reading controls, which Google's help says can search your screen headings too.</p>
+
+                <h2>If the page is your own</h2>
+                <p>Bigger, bolder text is not a heading. It carries the same emphasis, but a screen reader only gets a heading when the page is marked up as one.</p>
+                <p>Test a page in under a minute. Open it with NVDA and press NVDA and F7. If the Headings tab is empty, or holds two items where you expected ten, the missing ones are decoration. On a phone, cycle to Headings in TalkBack and swipe down; if nothing moves, there is nothing to move to.</p>
+                <p>Fixing it belongs to whoever edits the page: mark each section title as a heading, keep the levels in order, and give every section one heading that says what it is about.</p>
+
+                <h2>For a learner</h2>
+                <p>Learn one command first. In TalkBack it is the Headings reading control. In NVDA it is h. A long page stops being a wall once you can hear its outline.</p>
+
+                <h2>Sources</h2>
+                <ul>
+                <li><a href="https://support.google.com/accessibility/android/answer/6007066">https://support.google.com/accessibility/android/answer/6007066</a></li>
+                <li><a href="https://support.google.com/accessibility/android/answer/2633135">https://support.google.com/accessibility/android/answer/2633135</a></li>
+                <li><a href="https://support.google.com/accessibility/android/answer/6006598">https://support.google.com/accessibility/android/answer/6006598</a></li>
+                <li><a href="https://support.google.com/accessibility/android/answer/6110948">https://support.google.com/accessibility/android/answer/6110948</a></li>
+                <li><a href="https://www.nvaccess.org/files/nvda/documentation/userGuide.html">https://www.nvaccess.org/files/nvda/documentation/userGuide.html</a></li>
+                <li><a href="https://www.nvaccess.org/files/nvda/documentation/keyCommands.html">https://www.nvaccess.org/files/nvda/documentation/keyCommands.html</a></li>
+                </ul>
+                </article>
+                <nav>
+                <h2>Where to go next</h2>
+                <ul>
+                <li><a href="index.html">All tutorials</a></li>
+                <li><a href="../index.html">Tech for V.I. home page</a></li>
+                </ul>
+                </nav>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p><strong>Tech for V.I.</strong></p>
+            <p>Empowering the V.I. Community Through Technology.</p>
+            <p>Built with accessibility and inclusion in mind.</p>
+            <p>&copy; <span id="current-year">2026</span> Tech for V.I. All rights reserved.</p>
+        </div>
+    </footer>
+    <script>
+        document.getElementById("current-year").textContent = new Date().getFullYear();
+    </script>
+</body>
+</html>
