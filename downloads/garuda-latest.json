@@ -4,7 +4,9 @@
   "versionName": "1.49",
   "versionCode": 50,
   "apkUrl": "https://techforvi2020.github.io/tech_for_v.i/downloads/garuda-latest.apk",
+  "sizeBytes": 19711116,
   "sha256": "af49cbb38a54d962af589aeff7840fec2b9fd73a0ec5837c30c2e4a70aa24d22",
-  "size": 19711116,
-  "notes": "Real photographs of all five vehicles, animated with the journey. Quests, play with the screen off, and ride with a friend. The app now checks for updates on the new site."
+  "publishedAt": "2026-12-27",
+  "notes": "Real photographs of all five vehicles, animated with the journey. Quests, play with the screen off, and ride with a friend. The app now checks for updates on the new site.",
+  "minSdk": 21
 }
