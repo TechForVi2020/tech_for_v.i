@@ -1,12 +1,12 @@
 {
   "app": "Sadhana",
   "package": "com.vijay.sadhana",
-  "versionName": "6.0",
-  "versionCode": 48,
+  "versionName": "6.1",
+  "versionCode": 49,
   "apkUrl": "https://techforvi2020.github.io/tech_for_v.i/downloads/sadhana-latest.apk",
-  "sizeBytes": 3376947,
-  "sha256": "e4126897af5eab28fc2b905033f3c365ef74507176182336599ce15b7c21e15b",
-  "publishedAt": "2026-12-27",
-  "notes": "All five Learn tab courses bilingual with AI chapters, screen reader steps corrected, and updates now come from the permanent site.",
+  "sizeBytes": 3425951,
+  "sha256": "ffa4f9f97e4909ebe6c6b79bd5fd8f0637732716d033cad646190f99d139dd78",
+  "publishedAt": "2026-12-28",
+  "notes": "Two new courses: professional speaking and soft skills. Every course now spreads the correct answer across the options instead of always first.",
   "minSdk": 21
 }
