@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -13,6 +12,93 @@
     <link rel="stylesheet" href="style.css">
     <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
     <link rel="apple-touch-icon" sizes="192x192" href="assets/favicon-192.png">
+
+    <style>
+        .contact .section-intro { max-width: 760px; }
+        .contact form { margin-top: 1.5rem; max-width: 640px; }
+        .field { margin-bottom: 1.75rem; }
+        .field label {
+            display: block;
+            font-weight: bold;
+            margin-bottom: .4rem;
+        }
+        .field .hint {
+            display: block;
+            color: var(--muted);
+            font-size: 1rem;
+            margin-bottom: .4rem;
+        }
+        .field input,
+        .field textarea {
+            display: block;
+            width: 100%;
+            min-height: 3rem;
+            padding: .75rem;
+            font-family: inherit;
+            font-size: 1.1rem;
+            line-height: 1.5;
+            color: var(--text);
+            background: #fff;
+            border: 2px solid var(--border);
+            border-radius: 6px;
+        }
+        .field textarea { min-height: 10rem; resize: vertical; }
+        .field input:focus-visible,
+        .field textarea:focus-visible {
+            outline: 4px solid var(--focus);
+            outline-offset: 4px;
+        }
+        .field input[aria-invalid="true"],
+        .field textarea[aria-invalid="true"] { border-color: #a11212; }
+        .field-error {
+            margin: .5rem 0 0;
+            color: #a11212;
+            font-weight: bold;
+        }
+        .send-button {
+            display: block;
+            width: 100%;
+            min-height: 3.5rem;
+            padding: .85rem 1.5rem;
+            font-family: inherit;
+            font-size: 1.2rem;
+            font-weight: bold;
+            color: #fff;
+            background: var(--primary);
+            border: 2px solid var(--primary);
+            border-radius: 6px;
+            cursor: pointer;
+        }
+        .send-button:hover { background: var(--primary-hover); }
+        .send-button[disabled] { background: #52647a; border-color: #52647a; cursor: default; }
+        .send-button:focus-visible {
+            outline: 4px solid var(--focus);
+            outline-offset: 4px;
+        }
+        .form-message {
+            margin: 1.5rem 0;
+            padding: 1.25rem;
+            border: 3px solid var(--border);
+            border-radius: 10px;
+            background: #fff;
+        }
+        .form-message h2, .form-message h3 { margin-top: 0; }
+        .form-errors { border-color: #a11212; }
+        .form-errors ul { margin: .5rem 0 0; padding-left: 1.5rem; }
+        .form-errors li { font-weight: bold; }
+        .form-success { border-color: var(--primary); }
+        .form-message:focus-visible {
+            outline: 4px solid var(--focus);
+            outline-offset: 4px;
+        }
+        .honeypot {
+            position: absolute;
+            left: -9999px;
+            width: 1px;
+            height: 1px;
+            overflow: hidden;
+        }
+    </style>
 </head>
 
 <body>
@@ -48,16 +134,93 @@
             <div class="container">
                 <h1 id="contact-heading">Contact Us</h1>
 
-                <p>
+                <p class="section-intro">
                     Have a suggestion, found an issue, or want to
                     contribute to accessible technology? We welcome
                     feedback from the visually impaired community.
                 </p>
 
+                <h2>Send Us a Message</h2>
+
+                <p class="section-intro">
+                    Fill in the three boxes below and press Send. Your
+                    message is emailed to us at
+                    techfriends14@gmail.com, and you do not need an email
+                    app to send it. All three boxes are required.
+                </p>
+
+                <div class="form-message form-errors" id="form-errors"
+                     role="alert" tabindex="-1" hidden>
+                    <h3>Your message was not sent</h3>
+                    <p>Please fix the following and press Send again:</p>
+                    <ul id="form-error-list"></ul>
+                </div>
+
+                <div class="form-message form-success" id="form-success"
+                     role="status" tabindex="-1" hidden>
+                    <h3>Your message has been sent</h3>
+                    <p>
+                        Thank you. Your message has gone to Tech for V.I. at
+                        techfriends14@gmail.com. We will reply to the email
+                        address you gave us.
+                    </p>
+                </div>
+
+                <form id="contact-form"
+                      action="https://formsubmit.co/techfriends14@gmail.com"
+                      method="POST">
+
+                    <input type="hidden" name="_subject"
+                           value="New message from the Tech for V.I. website">
+                    <input type="hidden" name="_template" value="table">
+                    <input type="hidden" name="_captcha" value="false">
+                    <input type="hidden" name="_next"
+                           value="https://techforvi2020.github.io/tech_for_v.i/contact.html?sent=1">
+
+                    <div class="honeypot" aria-hidden="true">
+                        <label for="_honey">Leave this box empty</label>
+                        <input type="text" id="_honey" name="_honey"
+                               tabindex="-1" autocomplete="off">
+                    </div>
+
+                    <div class="field">
+                        <label for="name">Your name</label>
+                        <input type="text" id="name" name="name"
+                               autocomplete="name" required
+                               aria-describedby="name-error">
+                        <p class="field-error" id="name-error" hidden></p>
+                    </div>
+
+                    <div class="field">
+                        <label for="email">Your email address</label>
+                        <span class="hint" id="email-hint">
+                            So we can reply to you.
+                        </span>
+                        <input type="email" id="email" name="email"
+                               autocomplete="email" inputmode="email"
+                               autocapitalize="none" spellcheck="false"
+                               required
+                               aria-describedby="email-hint email-error">
+                        <p class="field-error" id="email-error" hidden></p>
+                    </div>
+
+                    <div class="field">
+                        <label for="message">Your message</label>
+                        <textarea id="message" name="message" rows="6"
+                                  required
+                                  aria-describedby="message-error"></textarea>
+                        <p class="field-error" id="message-error" hidden></p>
+                    </div>
+
+                    <button class="send-button" id="send-button" type="submit">
+                        Send message
+                    </button>
+                </form>
+
                 <h2>Email Us</h2>
 
                 <p>
-                    You can contact Tech for V.I. by email:
+                    You can also contact Tech for V.I. by email:
                 </p>
 
                 <p>
@@ -65,7 +228,9 @@
                 </p>
 
                 <p>
-                    Selecting the email address opens your email app with the recipient already filled in.
+                    Selecting the email address opens your email app with the
+                    recipient already filled in. If your phone or computer has
+                    no email app set up, use the form above instead.
                 </p>
             </div>
         </section>
@@ -94,6 +259,161 @@
     <script>
         document.getElementById("current-year").textContent =
             new Date().getFullYear();
+    </script>
+
+    <script>
+        (function () {
+            "use strict";
+
+            var form = document.getElementById("contact-form");
+            var button = document.getElementById("send-button");
+            var errorBox = document.getElementById("form-errors");
+            var errorList = document.getElementById("form-error-list");
+            var successBox = document.getElementById("form-success");
+
+            var fields = [
+                {
+                    input: document.getElementById("name"),
+                    error: document.getElementById("name-error"),
+                    check: function (value) {
+                        if (!value.trim()) {
+                            return "Enter your name.";
+                        }
+                        return "";
+                    }
+                },
+                {
+                    input: document.getElementById("email"),
+                    error: document.getElementById("email-error"),
+                    check: function (value) {
+                        if (!value.trim()) {
+                            return "Enter your email address.";
+                        }
+                        if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value.trim())) {
+                            return "Enter a valid email address, like name@example.com.";
+                        }
+                        return "";
+                    }
+                },
+                {
+                    input: document.getElementById("message"),
+                    error: document.getElementById("message-error"),
+                    check: function (value) {
+                        if (!value.trim()) {
+                            return "Enter your message.";
+                        }
+                        return "";
+                    }
+                }
+            ];
+
+            // With JavaScript running we show our own errors, which say what
+            // went wrong and where. Without it the browser's own checks and
+            // the form's normal post still work.
+            form.noValidate = true;
+
+            function clearErrors() {
+                errorBox.hidden = true;
+                errorList.innerHTML = "";
+                fields.forEach(function (field) {
+                    field.error.hidden = true;
+                    field.error.textContent = "";
+                    field.input.removeAttribute("aria-invalid");
+                });
+            }
+
+            function showErrors(problems) {
+                errorList.innerHTML = "";
+                problems.forEach(function (problem) {
+                    var item = document.createElement("li");
+                    var link = document.createElement("a");
+                    link.href = "#" + problem.input.id;
+                    link.textContent = problem.text;
+                    item.appendChild(link);
+                    errorList.appendChild(item);
+                });
+                errorBox.hidden = false;
+                errorBox.focus();
+            }
+
+            function validate() {
+                var problems = [];
+                fields.forEach(function (field) {
+                    var text = field.check(field.input.value);
+                    if (text) {
+                        field.error.textContent = text;
+                        field.error.hidden = false;
+                        field.input.setAttribute("aria-invalid", "true");
+                        problems.push({input: field.input, text: text});
+                    }
+                });
+                return problems;
+            }
+
+            function showSuccess() {
+                form.hidden = true;
+                successBox.hidden = false;
+                successBox.focus();
+            }
+
+            function showSendFailure() {
+                errorList.innerHTML = "";
+                var item = document.createElement("li");
+                item.textContent =
+                    "The message could not be sent. Check your connection and " +
+                    "press Send again, or email techfriends14@gmail.com directly.";
+                errorList.appendChild(item);
+                errorBox.hidden = false;
+                errorBox.focus();
+            }
+
+            // A plain post (no JavaScript) comes back to this page with
+            // ?sent=1, so the confirmation still appears.
+            if (/[?&]sent=1\b/.test(window.location.search)) {
+                showSuccess();
+            }
+
+            form.addEventListener("submit", function (event) {
+                event.preventDefault();
+                clearErrors();
+
+                var problems = validate();
+                if (problems.length > 0) {
+                    showErrors(problems);
+                    return;
+                }
+
+                var body = new URLSearchParams();
+                body.set("name", document.getElementById("name").value.trim());
+                body.set("email", document.getElementById("email").value.trim());
+                body.set("message", document.getElementById("message").value.trim());
+                body.set("_subject", "New message from the Tech for V.I. website");
+                body.set("_template", "table");
+                body.set("_captcha", "false");
+
+                button.disabled = true;
+                button.textContent = "Sending, please wait";
+
+                fetch("https://formsubmit.co/ajax/techfriends14@gmail.com", {
+                    method: "POST",
+                    headers: {"Accept": "application/json"},
+                    body: body
+                }).then(function (response) {
+                    return response.json();
+                }).then(function (data) {
+                    if (data && String(data.success) === "true") {
+                        showSuccess();
+                        return;
+                    }
+                    showSendFailure();
+                }).catch(function () {
+                    showSendFailure();
+                }).then(function () {
+                    button.disabled = false;
+                    button.textContent = "Send message";
+                });
+            });
+        })();
     </script>
 </body>
 </html>
