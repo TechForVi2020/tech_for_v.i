@@ -13,13 +13,6 @@
     <link rel="stylesheet" href="style.css">
     <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
     <link rel="apple-touch-icon" sizes="192x192" href="assets/favicon-192.png">
-    <style>
-        /* Visit counter. The line is laid out from the start and only its
-           visibility changes, so the number appearing moves nothing on the
-           page. It stays hidden when the count cannot be fetched. */
-        #visit-count { visibility: hidden; }
-        #visit-count.ready { visibility: visible; }
-    </style>
 </head>
 
 <body>
@@ -177,34 +170,12 @@
                 &copy; <span id="current-year">2026</span>
                 Tech for V.I. All rights reserved.
             </p>
-            <p id="visit-count">This site has been visited <span id="visit-count-number">000,000</span> times.</p>
         </div>
     </footer>
 
     <script>
         document.getElementById("current-year").textContent =
             new Date().getFullYear();
-    </script>
-    <script>
-        (function () {
-            var line = document.getElementById("visit-count");
-            var number = document.getElementById("visit-count-number");
-            if (!line || !number || !window.fetch) {
-                return;
-            }
-            fetch("https://techforvi.goatcounter.com/counter/TOTAL.json")
-                .then(function (response) {
-                    return response.ok ? response.json() : null;
-                })
-                .then(function (data) {
-                    if (!data || !data.count) {
-                        return;
-                    }
-                    number.textContent = data.count;
-                    line.classList.add("ready");
-                })
-                .catch(function () {});
-        }());
     </script>
     <script data-goatcounter="https://techforvi.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
