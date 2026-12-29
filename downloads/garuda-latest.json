@@ -1,12 +1,12 @@
 {
   "app": "Garuda",
   "package": "com.vijay.garuda",
-  "versionName": "1.49",
-  "versionCode": 50,
+  "versionName": "1.51",
+  "versionCode": 52,
   "apkUrl": "https://techforvi2020.github.io/tech_for_v.i/downloads/garuda-latest.apk",
-  "sizeBytes": 19711116,
-  "sha256": "af49cbb38a54d962af589aeff7840fec2b9fd73a0ec5837c30c2e4a70aa24d22",
-  "publishedAt": "2026-12-27",
-  "notes": "Real photographs of all five vehicles, animated with the journey. Quests, play with the screen off, and ride with a friend. The app now checks for updates on the new site.",
+  "sizeBytes": 19719308,
+  "sha256": "bb1f1ffd40120ab4e09b04149a246809f19d7d0fb137ab078f49fab46bbca888",
+  "publishedAt": "2026-12-29",
+  "notes": "Train passenger mode with cabin buttons and a ticket before boarding, another train passing on the ride, a track change button with an express warning, the red signal announced when it clears, the train's sound brought close, and higher speeds on long runs.",
   "minSdk": 21
 }
