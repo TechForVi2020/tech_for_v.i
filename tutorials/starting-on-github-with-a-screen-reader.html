@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Starting on GitHub with a screen reader | Tech for V.I.</title>
+    <meta name="description" content="What GitHub is, how to sign in, how to find a project and read it, three settings worth changing, and what GitHub Desktop does, in plain words.">
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="tutorials.css">
+    <link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32.png">
+    <link rel="apple-touch-icon" sizes="192x192" href="../assets/favicon-192.png">
+</head>
+<body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <header>
+        <div class="container header-inner">
+            <a class="brand" href="../index.html" aria-label="Tech for V.I. home"><img class="brand-logo" src="../assets/logo-transparent.svg" alt="Tech for V.I. logo: an eye drawn in thick gold lines, with a sound wave inside it" width="52" height="52"> Tech for V.I.</a>
+            <nav aria-label="Main navigation">
+                <ul>
+                    <li><a href="../index.html">Home</a></li>
+                    <li><a href="../projects.html">Our Projects</a></li>
+                    <li><a href="../updates.html">Updates</a></li>
+                    <li><a href="./" aria-current="page">Tutorials</a></li>
+                    <li><a href="../about.html">About Us</a></li>
+                    <li><a href="../contact.html">Contact Us</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main-content">
+        <section>
+            <div class="container">
+                <article>
+                <h1>Starting on GitHub with a screen reader</h1>
+                <p class="small">By kannadiga. 30 December 2026.</p>
+
+                <p>GitHub is a website where people keep code and work on it together. You can read most of it without an account. This guide stops at the beginning: what GitHub is, signing in, finding a project, reading it, three settings worth changing, and a free app that makes the rest easier.</p>
+
+                <h2>What GitHub is</h2>
+                <p>A project on GitHub is called a repository. It holds the project's files and the whole history of the changes made to them. You find one by two names, the owner and the repository, which is why the addresses look like github.com/example/hello-world, where example is the owner and hello-world is the repository.</p>
+                <p>Most repositories have a README file. It is the page that says what the project is for, and it is the first thing to read.</p>
+
+                <h2>Signing up and signing in</h2>
+                <p>You need an email address, a password and a username. Your username is public and it appears on everything you do, so pick one you do not mind people reading. GitHub emails you a code while you sign up, and a link to confirm your address afterwards.</p>
+                <p>Signing in later takes the same email and password. If GitHub asks you to add a second step, the easiest one on a phone is the GitHub mobile app. It sends a message to your phone and you tap Approve instead of typing a code.</p>
+
+                <h2>Finding a project and reading it</h2>
+                <p>Press s on any GitHub page and the search box takes what you type. Put in the name of a project, or of a person. Enter opens the result.</p>
+                <p>A repository's front page lists its files in a table. Your screen reader can move through the table a cell at a time, and Enter opens the file you are on. Below the files is the README, which is usually where to start.</p>
+                <p>If you already know the address, typing github.com and the two names into your browser's address bar is faster than searching.</p>
+
+                <h2>Three settings to change first</h2>
+                <p>Open Settings from your profile picture, top right, then Accessibility.</p>
+                <p>Turn hovercards off. They are the small previews that appear when a mouse rests on a link, and with a screen reader on they add a spoken shortcut to every link you pass.</p>
+                <p>Turn link underlines on, so that a link is not shown by colour alone.</p>
+                <p>If single letters keep firing when you meant to type, turn Character keys off. Shortcuts that use Ctrl still work, but s for the search box stops working.</p>
+
+                <h2>GitHub Desktop</h2>
+                <p>GitHub Desktop is a free app for Windows and Mac. It copies a project's files to your computer, shows you what you changed, and sends the changes to GitHub with buttons instead of typed commands.</p>
+                <p>GitHub's own accessibility report for Desktop marks every item it tests as supported. The report for the website does not, and for a lot of blind people Desktop is the easier way in.</p>
+                <p>It does not replace the site. Issues, your account settings, and anything you only want to look at stay on the website, and Desktop runs on a computer, not a phone.</p>
+
+                <h2>Sources</h2>
+                <ul>
+                <li><a href="https://accessibility.github.com/documentation/guide/repos/">https://accessibility.github.com/documentation/guide/repos/</a></li>
+                <li><a href="https://accessibility.github.com/conformance/desktop-github-com/">https://accessibility.github.com/conformance/desktop-github-com/</a></li>
+                <li><a href="https://docs.github.com/en/desktop/overview/about-github-desktop">https://docs.github.com/en/desktop/overview/about-github-desktop</a></li>
+                <li><a href="https://docs.github.com/en/account-and-profile/how-tos/account-settings/managing-accessibility-settings">https://docs.github.com/en/account-and-profile/how-tos/account-settings/managing-accessibility-settings</a></li>
+                </ul>
+                </article>
+                <nav>
+                <h2>Where to go next</h2>
+                <ul>
+                <li><a href="index.html">All tutorials</a></li>
+                <li><a href="../index.html">Tech for V.I. home page</a></li>
+                <li><a href="finding-your-way-around-a-long-page.html">Finding your way around a long page with headings</a></li>
+                <li><a href="https://accessibility.github.com/documentation">GitHub's own screen reader guides</a></li>
+                </ul>
+                </nav>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p><strong>Tech for V.I.</strong></p>
+            <p>Empowering the V.I. Community Through Technology.</p>
+            <p>Built with accessibility and inclusion in mind.</p>
+            <p>&copy; <span id="current-year">2026</span> Tech for V.I. All rights reserved.</p>
+        </div>
+    </footer>
+    <script>
+        document.getElementById("current-year").textContent = new Date().getFullYear();
+    </script>
+    <script data-goatcounter="https://techforvi.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
