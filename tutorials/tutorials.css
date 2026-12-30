@@ -3,3 +3,11 @@
 .card h2 a{text-decoration:none}
 .small{font-size:1rem;color:var(--muted);margin-top:0}
 .container article{max-width:46rem}
+
+/* The "Where to go next" nav sits inside <main>, on the white page background.
+   The shared stylesheet colours every nav link white for the header bar, which
+   left these two links invisible. Scope the colours back for in-page nav only. */
+main nav a{color:#123b78}
+main nav a:visited{color:#123b78}
+main nav a:hover{color:#092653}
+main nav a:focus-visible{outline:4px solid #b45309;outline-offset:4px}
