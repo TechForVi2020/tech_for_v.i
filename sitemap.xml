@@ -32,9 +32,15 @@
   </url>
   <url>
     <loc>https://techforvi2020.github.io/tech_for_v.i/tutorials/</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://techforvi2020.github.io/tech_for_v.i/tutorials/upi-fraud-and-the-first-hour.html</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
   </url>
   <url>
     <loc>https://techforvi2020.github.io/tech_for_v.i/tutorials/pay-by-qr-code-when-you-cannot-see-it.html</loc>
@@ -97,3 +103,4 @@
     <priority>0.6</priority>
   </url>
 </urlset>
+
